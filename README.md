@@ -4,7 +4,9 @@ BSc Candidate in International Business Administration
 I'm a final-year BSc student in International Business Administration at Johannes Kepler University Linz, Austria, with my bachelor's thesis defence planned for June 2027. I'm interested in how data, business processes and technology can help organisations make better decisions and improve operational performance.
 
 I'm building a portfolio at the intersection of business analysis, digital transformation and consulting, with a particular focus on translating analytical findings into practical business recommendations.
+
 Selected projects
+
 Nordberg — Order-to-Cash Optimisation & Digital Transformation
 An end-to-end transformation case study for a fictional industrial company. It examines 48,000 synthetic order receipts, identifies operational and control gaps, and evaluates alternative transformation approaches.
 - Process performance analysis, SQL and process mining
