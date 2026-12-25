@@ -31,12 +31,12 @@ Portfolio focus: translating financial and operational data into actionable busi
 - Financial analysis and business cases	Data visualisation and reproducible analytics,
 - Transformation planning	Process mining concepts
   
--->What I'm working towards
+What I'm working towards
 - Developing stronger analytical and problem-solving skills through practical case studies.
 - Deepening my understanding of digital business models, process optimisation and technology-enabled transformation.
 - Pursuing opportunities in business analytics, digital transformation and consulting.
 
--->Portfolio approach
+Portfolio approach
 - The projects use fictional companies and synthetic data rather than confidential client information. 
 - AI-assisted reference materials support my learning. 
 - I aim to independently validate the methods, understand the code and assumptions, and explain the business conclusions. 
