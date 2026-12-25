@@ -24,23 +24,23 @@ Portfolio focus: translating financial and operational data into actionable busi
 <!-- After publication, add this link below the project:
 [Explore EuroTrade](https://github.com/michalrekos/eurotrade-business-performance)
 -->Skills & areas of interest
-- Business & consulting	Data & technology,
-- Business performance analysis	Python, pandas and NumPy,
-- Business process analysis and BPMN	SQL and SQLite,
-- Digital transformation	Jupyter notebooks,
-- Financial analysis and business cases	Data visualisation and reproducible analytics,
+- Business & consulting	Data & technology
+- Business performance analysis	Python, pandas and NumPy
+- Business process analysis and BPMN	SQL and SQLite
+- Digital transformation	Jupyter notebooks
+- Financial analysis and business cases	Data visualisation and reproducible analytics
 - Transformation planning	Process mining concepts
   
 What I'm working towards
-- Developing stronger analytical and problem-solving skills through practical case studies.
-- Deepening my understanding of digital business models, process optimisation and technology-enabled transformation.
-- Pursuing opportunities in business analytics, digital transformation and consulting.
+- Developing stronger analytical and problem-solving skills through practical case studies
+- Deepening my understanding of digital business models, process optimisation and technology-enabled transformation
+- Pursuing opportunities in business analytics, digital transformation and consulting
 
 Portfolio approach
-- The projects use fictional companies and synthetic data rather than confidential client information. 
-- AI-assisted reference materials support my learning. 
-- I aim to independently validate the methods, understand the code and assumptions, and explain the business conclusions. 
-- Project repositories will document the scope, limitations and reproducibility of the analyses.
+- The projects use fictional companies and synthetic data rather than confidential client information
+- AI-assisted reference materials support my learning
+- I aim to independently validate the methods, understand the code and assumptions, and explain the business conclusions
+- Project repositories will document the scope, limitations and reproducibility of the analyses
 
 
 
