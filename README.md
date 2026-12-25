@@ -1,5 +1,5 @@
 Hi, I'm Michał Rekos
-BSc Candidate in International Business Administration | Business Analytics | Digital Transformation
+BSc Candidate in International Business Administration
 
 I'm a final-year BSc student in International Business Administration at Johannes Kepler University Linz, Austria, with my bachelor's thesis defence planned for June 2027. I'm interested in how data, business processes and technology can help organisations make better decisions and improve operational performance.
 
